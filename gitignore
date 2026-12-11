@@ -1,0 +1,6 @@
+# Never commit personal data or API keys
+data/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
